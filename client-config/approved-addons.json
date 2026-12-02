@@ -1,5 +1,47 @@
 [
  {
+  "name": "autobox",
+  "programs": [
+   "Ashita"
+  ]
+ },
+ {
+  "name": "followme",
+  "programs": [
+   "Ashita"
+  ]
+ },
+ {
+  "name": "Gambits",
+  "programs": [
+   "Ashita"
+  ]
+ },
+ {
+  "name": "servermenu",
+  "programs": [
+   "Ashita"
+  ]
+ },
+ {
+  "name": "squadexp",
+  "programs": [
+   "Ashita"
+  ]
+ },
+ {
+  "name": "squadpanel",
+  "programs": [
+   "Ashita"
+  ]
+ },
+ {
+  "name": "squadtrade",
+  "programs": [
+   "Ashita"
+  ]
+ },
+ {
   "name": "AbilityAnimation",
   "programs": [
    "Ashita"
